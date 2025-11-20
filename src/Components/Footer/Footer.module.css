@@ -1,0 +1,20 @@
+.footer_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 12%;
+    border-top: 2px solid #bf52ff;
+    gap: 20px;
+}
+
+.footer_wrapper img {
+    width: 90px;
+}
+
+.footer_wrapper ul li {
+    margin: 20px;
+}
+
+.footer_wrapper p {
+    color: #bf52ff;
+}

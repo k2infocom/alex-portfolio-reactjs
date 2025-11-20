@@ -1,0 +1,78 @@
+.Skils_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5% 12%;
+}
+
+.Skils_wrapper h1 {
+    margin-bottom: 30px;
+    font-size: 45px;
+}
+
+.Skils_wrapper p{
+    color: #fff;
+}
+
+.Skils_card_wrapper {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    width: 100%;
+    margin-top: 50px;
+}
+
+.Skils_card {
+    width: 85%;
+    height: fit-content;
+    padding: 30px 25px;
+    border-radius: 12px;
+    background-color: #1b0f33;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid #1b0f33;
+    gap: 20px;
+    color: #fff;
+    transition: .6s;
+}
+.Skils_card:hover {
+    background-color: #22143f;
+    border-color: #8760f7;
+}
+
+
+.Skils_card_wrapper .Skils_card img{
+    width: 50px;
+    height: 50px;
+    filter: grayscale(100%);
+    transition: .6s;
+}
+
+.Skils_card_wrapper .Skils_card:hover img{
+    filter: grayscale(0%);
+}
+
+@media screen and (max-width:1400px) {
+    .Skils_card_wrapper {
+        grid-template-columns: repeat(4,1fr);
+        gap: 30px;
+        place-items: center;
+    }
+}
+
+@media screen and (max-width:1100px) {
+    .Skils_card_wrapper {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media screen and (max-width:900px) {
+    .Skils_card_wrapper {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media screen and (max-width:768px) {
+    .Skils_card_wrapper {
+        grid-template-columns: repeat(1,1fr);
+    }
+}
